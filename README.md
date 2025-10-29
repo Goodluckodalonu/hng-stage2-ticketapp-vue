@@ -177,4 +177,4 @@ Errors display inline or as toast messages.
 Built by **Goodluck Odalonu** for **HNG Stage 2 Frontend Task**
 This project is **open-source** feedback and contributions are welcome!
 
-> Star ⭐ the repo or open an issue if you’d like to suggest improvements.
+> Star the repo or open an issue if you’d like to suggest improvements.
